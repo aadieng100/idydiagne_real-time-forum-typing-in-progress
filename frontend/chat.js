@@ -419,7 +419,9 @@ function OpenChat(rid, conn, data, currId, firstId, currChatUserId) {
 function animateDots(typingInterval) {
     var typingText = document.querySelector("#typing-text"); // Get the element with ID "typing-text"
     typingText.textContent = "is typing"; // Set the text content to "is typing"
+    typingText.style.color = "#27ae60"; // Set the color
     var dotsContainer = document.querySelector("#typing-dots"); // Get the element with ID "typing-dots"
+    dotsContainer.style.color = "#27ae60"; // Set the color
     dotsContainer.innerHTML = "";
     var dotsCount = 1;
     var maxDots = 3;
@@ -434,7 +436,7 @@ function animateDots(typingInterval) {
     // Stop the dots animation after a certain duration
     setTimeout(function () {
         clearInterval(dotsAnimationInterval);
-        typingText.textContent = ""; // Clear the typing notification after the animation ends
+        // typingText.textContent = ""; // Clear the typing notification after the animation ends
     }, typingInterval);
 }
 
