@@ -137,7 +137,7 @@ function sendMsg(conn, rid, msg, msg_type) {
         return;
     }
     msg.innerHTML = "";
-
+    msg.value = msg.value.trim();
     if (!msg.value) {
         console.log("No message");
         return false;
